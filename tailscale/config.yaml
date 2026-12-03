@@ -1,6 +1,6 @@
 ---
 name: Tailscale
-version: 1.104.7
+version: 1.106.3
 slug: tailscale
 description: Zero config VPN for building secure networks
 url: https://github.com/julianterheide-bit/ha-addons
